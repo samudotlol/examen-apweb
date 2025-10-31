@@ -1,0 +1,155 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #fff; 
+}
+
+header {
+    position: fixed; /* Para que el header no se mueva */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #74025d;
+    color: white;
+    padding: 15px;
+    text-align: center; /* Alinear el texto al centro del cuadro */
+    font-size: 1.2em; /* Definir el tamaño del texto */
+}
+
+footer {
+    position: fixed; /* Igual a lo que pone en el header */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(to right, #000d82, #ff5500);
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.main-container {
+    display: flex;
+    min-height: 100vh; /* Altura minimo del contenido, ayuda a centrar el contenido */
+    padding-top: 60px;
+    padding-bottom: 60px;
+    align-items: center;
+}
+
+nav {
+    flex: 0 0 200px;
+    padding: 30px 20px;
+}
+
+nav h3 {
+    color: #FF4500;
+    font-size: 1.1em;
+    margin-top: 0;
+}
+
+nav a {
+    display: block;
+    color: #007bff;
+    text-decoration: none;
+    margin-bottom: 10px;
+    font-size: 0.9em;
+}
+
+nav a:hover {
+    /* PUT SOMETHING HERE */
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    justify-content: center;
+    height: fit-content;
+    margin: auto 0;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #ccc;
+    flex-basis: 32%;
+    background-color: #000;
+    height: 400px;
+}
+
+.card-header {
+    padding-top: 8px;
+    text-align: center;
+}
+
+.card-footer {
+    background-color: #ccc;
+    color: #000;
+    text-align: center;
+    padding: 8px;
+    font-size: 0.9em;
+}
+
+.card-body {
+    padding: 15px;
+    flex-grow: 1;
+    overflow: auto;
+}
+
+.card-body p {
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: justify;
+    margin: 0;
+}
+
+.card-body img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card-body.img-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-body.img-container img {
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9em;
+}
+
+th,
+td {
+    border: 1px solid #777;
+    padding: 8px;
+    text-align: center;
+}
+
+thead th {
+    background-color: blue;
+    color: white;
+}
+
+tbody tr td {
+    background-color: #ffffff;
+    color: #000;
+    font-weight: bold;
+}
